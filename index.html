@@ -32,7 +32,7 @@ section h2{margin:30px 0 12px;font-size:1.3rem;border-bottom:2px solid var(--lin
 #none{text-align:center;color:var(--muted);display:none;margin:30px}
 </style><meta property="og:title" content="קטלוג המצגות – הקול החמישי">
 <meta property="og:description" content="1227 מצגות לימוד בחומש, חגים, גדולי ישראל, תפילה, ארץ ישראל ומעגל החיים – עם חיפוש גם בתוך המצגות.">
-<meta property="og:image" content="https://yudataub.github.io/kol-toda-og/og/sr-mitzgot-index.jpg">
+<meta property="og:image" content="https://www.kol-toda.co.il/kol-toda-og/og/sr-mitzgot-index.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://www.kol-toda.co.il/mitzgot/">
@@ -62,7 +62,7 @@ S.forEach(function(s){
     if(g!==cur){ if(cur!==null) h+="</div></div>"; cur=g; gi++; var e=i.e||g; if(g&&e!==lastE){ lastE=e; subs.push('<a href="#'+s[0]+"-"+gi+'">'+esc(e)+"</a>"); }
       h+='<div class="grp" id="'+s[0]+"-"+gi+'">'+(g?"<h3 class=\"gh\">"+esc(g)+"</h3>":"")+'<div class="grid">'; }
     i.k=norm(i.t+" "+(i.b||[]).join(" ")+" "+g);
-    h+='<div class="card" data-id="'+i.id+'"><a href="'+G+i.id+'" target="_blank" rel="noopener"><img loading="lazy" src="https://yudataub.github.io/kol-toda-img/mitzgot/img/'+i.id+'.webp" alt="">'
+    h+='<div class="card" data-id="'+i.id+'"><a href="'+G+i.id+'" target="_blank" rel="noopener"><img loading="lazy" src="https://www.kol-toda.co.il/kol-toda-img/mitzgot/img/'+i.id+'.webp" alt="">'
       +'<div class="txt"><h3>'+esc(i.t)+'</h3>'+(i.b&&i.b.length?'<ul class="bul">'+i.b.map(function(b){return "<li>"+esc(b)+"</li>";}).join("")+"</ul>":"")
       +'<div class="meta">'+i.n+' שקפים</div><span class="go">פתיחה ב-Gamma ↗</span></div></a>'
       +(i.a&&i.a.length?'<div class="alts">עוד גרסאות: '+i.a.map(function(a,k){return '<a href="'+G+a+'" target="_blank" rel="noopener">גרסה '+(k+2)+"</a>";}).join("")+"</div>":"")
